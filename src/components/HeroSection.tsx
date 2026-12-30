@@ -60,6 +60,7 @@ export function HeroSection() {
                 Book
                 <br />
                 Now.
+                <span className="sr-only"> — Smile With Fave Call Centre Services</span>
               </h1>
 
               {/* Amber starburst badge directly referencing the banner */}

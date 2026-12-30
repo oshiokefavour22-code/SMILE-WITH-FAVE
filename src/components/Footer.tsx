@@ -43,7 +43,7 @@ export function Footer() {
                 <span className="block h-12 w-16 overflow-hidden">
                   <img
                     src={CONTACT_INFO.logoPath}
-                    alt="Smile With Fave"
+                    alt="Smile With Fave — Personal and Business Call Centre"
                     referrerPolicy="no-referrer"
                     className="logo-crop h-full w-full scale-[1.3] object-cover object-center"
                   />

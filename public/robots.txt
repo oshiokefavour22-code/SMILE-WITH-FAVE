@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smile-with-fave.vercel.app/sitemap.xml
